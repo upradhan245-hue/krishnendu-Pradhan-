@@ -1,0 +1,5 @@
+{
+  "name": "FlexiPay BNPL",
+  "description": "A modern Buy Now, Pay Later application featuring real-time transaction tracking, EMI calculations, and seamless e-commerce integration.",
+  "requestFramePermissions": []
+}
